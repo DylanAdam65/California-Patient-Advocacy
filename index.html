@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>California Patient Advocacy | Financial Healthcare Navigation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        forest: '#143625',
+                        sage: '#4A6B5D',
+                        onyx: '#2B2D2F',
+                        alabaster: '#FAF8F5',
+                        terracotta: '#D9534F',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .cta-glow:hover {
+            box-shadow: 0 10px 25px -5px rgba(217, 83, 79, 0.4);
+        }
+        .hero-fallback {
+            background: linear-gradient(135deg, #143625 0%, #4A6B5D 100%);
+        }
+        /* Hide scrollbar for smooth design */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF8F5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4A6B5D;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-alabaster text-onyx font-sans antialiased overflow-x-hidden selection:bg-terracotta selection:text-alabaster pb-16 md:pb-0">
+
+    <div class="fixed bottom-0 left-0 right-0 p-3 bg-white/95 backdrop-blur-md border-t border-sage/20 z-50 md:hidden shadow-[0_-5px_20px_rgba(0,0,0,0.1)]">
+        <a href="#intake" class="block w-full bg-terracotta text-alabaster text-center py-4 rounded-xl font-bold tracking-wide shadow-md active:scale-95 transition-transform duration-200">
+            Get Help With Your Bill Now
+        </a>
+    </div>
+
+    <header class="fixed top-4 left-0 right-0 z-40 mx-auto max-w-7xl px-4 transition-all duration-300" id="main-nav">
+        <div class="bg-alabaster/95 backdrop-blur-md rounded-2xl shadow-[0_8px_30px_rgb(43,45,47,0.08)] border border-sage/20 px-6 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group focus:outline-none" aria-label="California Patient Advocacy Home">
+                <svg class="w-10 h-10 transition-transform duration-500 group-hover:rotate-6" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 5L15 20V50C15 72.5 50 95 50 95C50 95 85 72.5 85 50V20L50 5Z" fill="#143625"/>
+                    <path d="M50 25V75" stroke="#FAF8F5" stroke-width="8" stroke-linecap="round"/>
+                    <path d="M25 50H75" stroke="#FAF8F5" stroke-width="8" stroke-linecap="round"/>
+                    <path d="M50 12L21 24.5V50C21 68 50 86 50 86C50 86 79 68 79 50V24.5L50 12Z" stroke="#4A6B5D" stroke-width="3"/>
+                </svg>
+                <div class="flex flex-col">
+                    <span class="text-lg font-bold tracking-tight text-forest leading-tight uppercase">California</span>
+                    <span class="text-xs tracking-widest text-sage font-medium uppercase -mt-0.5">Patient Advocacy</span>
+                </div>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#services" class="text-onyx font-semibold hover:text-terracotta transition-colors duration-200">Services</a>
+                <a href="#about" class="text-onyx font-semibold hover:text-terracotta transition-colors duration-200">About Ken</a>
+                <a href="#intake" class="bg-forest text-alabaster px-6 py-2.5 rounded-xl text-sm font-bold hover:bg-sage transition-all duration-300 transform hover:-translate-y-0.5 shadow-md">Secure Portal</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="reveal-hero relative min-h-[100vh] flex items-center justify-center pt-24 px-6 overflow-hidden hero-fallback">
+        <img src="https://media.licdn.com/dms/image/sync/v2/D4E27AQFDv2wxNSgZFw/articleshare-shrink_1280_800/B4EZ2.riIJIgAU-/0/1777020577969?e=2147483647&v=beta&t=2Uv8-t_arq046gXZpM4ISgnIaxZIY_kVCGuZ2I0Rims" alt="Senior couple reviewing bills with advisor" class="absolute inset-0 w-full h-full object-cover z-0 opacity-80 mix-blend-overlay">
+        
+        <div class="absolute inset-0 bg-forest/70 z-10"></div>
+        
+        <div class="relative z-20 max-w-5xl mx-auto text-center mt-12 w-full">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 bg-alabaster/10 text-alabaster border border-alabaster/20 text-xs font-bold tracking-wider uppercase rounded-full mb-8 backdrop-blur-sm">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-terracotta" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                Now Serving Santa Maria and the Central Coast
+            </span>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-alabaster tracking-tight max-w-4xl mx-auto leading-tight md:leading-none">
+                You Fought the Illness.<br>We Will Fight the Bill.
+            </h1>
+            <p class="mt-8 text-lg md:text-xl text-alabaster/90 max-w-2xl mx-auto leading-relaxed drop-shadow-md">
+                Protecting your retirement security from unfair healthcare debt. Expert financial advocacy, forensic billing audits, and insurance appeals managed by a veteran advisor.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#intake" class="cta-glow w-full sm:w-auto bg-terracotta text-alabaster px-8 py-4 rounded-xl font-bold tracking-wide shadow-xl transition-all duration-300 transform hover:-translate-y-1 block">
+                    Schedule Your Free Consultation
+                </a>
+                <a href="#services" class="w-full sm:w-auto bg-alabaster/10 border border-alabaster/30 text-alabaster px-8 py-4 rounded-xl font-bold hover:bg-alabaster/20 backdrop-blur-sm transition-all duration-300 block">
+                    Explore Our Services
+                </a>
+            </div>
+            
+            <div class="mt-12 pt-8 border-t border-alabaster/20 flex flex-col sm:flex-row flex-wrap justify-center items-center gap-6 text-sm text-alabaster/80 font-medium tracking-wide">
+                <span class="flex items-center gap-2">
+                    <svg class="w-5 h-5 text-terracotta" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                    30+ Years Financial Experience
+                </span>
+                <span class="flex items-center gap-2">
+                    <svg class="w-5 h-5 text-terracotta" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                    As Featured in Noozhawk
+                </span>
+                <span class="flex items-center gap-2">
+                    <svg class="w-5 h-5 text-terracotta" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                    100% Local to Santa Barbara County
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <section class="reveal-section py-32 px-6 bg-alabaster relative z-20 -mt-8 rounded-t-[3rem] shadow-[0_-15px_50px_rgba(0,0,0,0.05)]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-20 md:mb-28">
+                <span class="text-terracotta font-bold tracking-widest uppercase text-sm mb-4 block">The Problem</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-forest tracking-tight">Medical Bureaucracy is Overwhelming.</h2>
+                <p class="text-onyx/70 mt-6 text-lg md:text-xl">You do not have to fight confusing hospital systems and corporate insurance networks on your own.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 lg:gap-10">
+                <div class="group relative p-10 rounded-[2rem] bg-white border border-sage/10 shadow-xl shadow-sage/5 transition-all duration-500 hover:shadow-2xl hover:shadow-sage/10 hover:-translate-y-2 overflow-hidden md:mt-12">
+                    <div class="absolute -bottom-8 -right-4 text-[140px] font-black text-sage/5 group-hover:text-terracotta/5 transition-colors duration-500 z-0 select-none leading-none">1</div>
+                    <div class="relative z-10">
+                        <div class="w-14 h-14 bg-alabaster border border-sage/20 text-terracotta rounded-2xl flex items-center justify-center mb-8 group-hover:bg-terracotta group-hover:text-alabaster transition-colors duration-300 shadow-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 14l6-6m-5.5.5h.01m4.99 5h.01M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16l3.5-2 3.5 2 3.5-2 3.5 2z" /></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-forest mb-4">The Sticker Shock</h3>
+                        <p class="text-onyx/70 leading-relaxed text-sm">You received an astronomical statement from a hospital stay and the line items make absolutely no sense to you.</p>
+                    </div>
+                </div>
+
+                <div class="group relative p-10 rounded-[2rem] bg-forest border border-forest text-alabaster shadow-2xl shadow-forest/20 transition-all duration-500 hover:-translate-y-4 overflow-hidden z-20">
+                    <div class="absolute -bottom-8 -right-4 text-[140px] font-black text-white/5 transition-colors duration-500 z-0 select-none leading-none">2</div>
+                    <div class="relative z-10">
+                        <div class="w-14 h-14 bg-white/10 border border-white/20 text-terracotta rounded-2xl flex items-center justify-center mb-8 backdrop-blur-sm group-hover:bg-terracotta group-hover:text-white transition-colors duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Wrongful Denials</h3>
+                        <p class="text-alabaster/70 leading-relaxed text-sm">Your insurance carrier claims a critical treatment was not medically necessary, leaving you with massive out of pocket expenses.</p>
+                    </div>
+                </div>
+
+                <div class="group relative p-10 rounded-[2rem] bg-white border border-sage/10 shadow-xl shadow-sage/5 transition-all duration-500 hover:shadow-2xl hover:shadow-sage/10 hover:-translate-y-2 overflow-hidden md:mt-12">
+                    <div class="absolute -bottom-8 -right-4 text-[140px] font-black text-sage/5 group-hover:text-terracotta/5 transition-colors duration-500 z-0 select-none leading-none">3</div>
+                    <div class="relative z-10">
+                        <div class="w-14 h-14 bg-alabaster border border-sage/20 text-terracotta rounded-2xl flex items-center justify-center mb-8 group-hover:bg-terracotta group-hover:text-alabaster transition-colors duration-300 shadow-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-forest mb-4">The Eldercare Drain</h3>
+                        <p class="text-onyx/70 leading-relaxed text-sm">You are trying to protect an aging parent's life savings, but confusing Medicare rules threaten their long term financial stability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="reveal-section py-32 px-6 bg-white relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-12 gap-16 items-start">
+                
+                <div class="lg:col-span-5 lg:sticky lg:top-32">
+                    <div class="w-16 h-1.5 bg-terracotta mb-8 rounded-full"></div>
+                    <span class="text-sm font-bold text-sage tracking-widest uppercase">Areas of Expertise</span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-forest tracking-tight mt-4 leading-[1.1]">Focused Financial Protection</h2>
+                    <p class="mt-6 text-onyx/70 text-lg leading-relaxed">
+                        We apply corporate wealth management auditing tools to aggressively minimize your medical debt, ensuring your assets remain where they belong—with your family.
+                    </p>
+                    <a href="#intake" class="inline-flex items-center gap-4 mt-10 text-forest font-bold hover:text-terracotta transition-colors duration-300 group">
+                        Request a case assessment 
+                        <span class="w-12 h-12 rounded-full bg-alabaster border border-sage/20 flex items-center justify-center group-hover:bg-terracotta/10 group-hover:border-terracotta/30 transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                        </span>
+                    </a>
+                </div>
+                
+                <div class="lg:col-span-7 space-y-6">
+                    
+                    <div class="group p-8 md:p-10 rounded-[2rem] bg-alabaster border border-sage/10 hover:bg-white hover:shadow-2xl hover:shadow-sage/5 hover:border-sage/30 transition-all duration-500 relative overflow-hidden cursor-pointer">
+                        <div class="absolute left-0 top-0 bottom-0 w-2 bg-forest transition-transform duration-500 scale-y-0 group-hover:scale-y-100 origin-top"></div>
+                        <div class="flex flex-col sm:flex-row gap-6 sm:gap-8 items-start relative z-10">
+                            <div class="w-16 h-16 shrink-0 bg-white shadow-sm rounded-2xl flex items-center justify-center border border-sage/10 text-forest group-hover:text-terracotta transition-colors duration-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-forest mb-3">Senior Healthcare Planning</h3>
+                                <p class="text-onyx/70 leading-relaxed">Dedicated guidance for retirees and their adult children. We help map out Medicare options, isolate coverage gaps, and implement asset defense strategies to protect life savings from chronic care fees.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="group p-8 md:p-10 rounded-[2rem] bg-alabaster border border-sage/10 hover:bg-white hover:shadow-2xl hover:shadow-sage/5 hover:border-sage/30 transition-all duration-500 relative overflow-hidden cursor-pointer">
+                        <div class="absolute left-0 top-0 bottom-0 w-2 bg-forest transition-transform duration-500 scale-y-0 group-hover:scale-y-100 origin-top"></div>
+                        <div class="flex flex-col sm:flex-row gap-6 sm:gap-8 items-start relative z-10">
+                            <div class="w-16 h-16 shrink-0 bg-white shadow-sm rounded-2xl flex items-center justify-center border border-sage/10 text-forest group-hover:text-terracotta transition-colors duration-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-forest mb-3">Forensic Medical Audits</h3>
+                                <p class="text-onyx/70 leading-relaxed">Up to eighty percent of complicated hospital summaries contain billing mistakes. We dissect every line charge to uncover duplicate listings, unbundled services, and overcoded rates before negotiating lower totals.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="group p-8 md:p-10 rounded-[2rem] bg-alabaster border border-sage/10 hover:bg-white hover:shadow-2xl hover:shadow-sage/5 hover:border-sage/30 transition-all duration-500 relative overflow-hidden cursor-pointer">
+                        <div class="absolute left-0 top-0 bottom-0 w-2 bg-forest transition-transform duration-500 scale-y-0 group-hover:scale-y-100 origin-top"></div>
+                        <div class="flex flex-col sm:flex-row gap-6 sm:gap-8 items-start relative z-10">
+                            <div class="w-16 h-16 shrink-0 bg-white shadow-sm rounded-2xl flex items-center justify-center border border-sage/10 text-forest group-hover:text-terracotta transition-colors duration-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-forest mb-3">Insurance Denial Appeals</h3>
+                                <p class="text-onyx/70 leading-relaxed">We cut through corporate red tape by drafting formal appeals rooted in policy contracts. We challenge corporate denials directly so you do not have to endure hours on stressful support calls.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="reveal-section py-32 px-6 bg-alabaster">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            
+            <div class="relative w-full aspect-video bg-onyx rounded-[2rem] overflow-hidden shadow-2xl border border-sage/20 group">
+                <div class="absolute inset-0 bg-[url('http://googleusercontent.com/image_collection/image_retrieval/10233646629725613686_1')] bg-cover bg-center opacity-40"></div>
+                <div class="absolute inset-0 bg-forest/40 mix-blend-multiply"></div>
+                
+                <div class="absolute inset-0 flex flex-col items-center justify-center z-10 p-6 text-center">
+                    <div class="w-20 h-20 bg-terracotta/90 rounded-full flex items-center justify-center cursor-pointer group-hover:scale-110 group-hover:bg-terracotta transition-all duration-300 shadow-xl mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-white ml-1" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z" />
+                        </svg>
+                    </div>
+                    <span class="text-white font-bold tracking-wide drop-shadow-md">Hear from Ken (60 Seconds)</span>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <span class="text-sm font-bold text-sage tracking-widest uppercase">Meet Your Advocate</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-forest tracking-tight">Ken Partch</h2>
+                <div class="w-20 h-1 bg-terracotta rounded-full mb-8"></div>
+                <p class="text-onyx/80 leading-relaxed text-lg">
+                    After spending more than thirty years as a local wealth manager, financial advisor, and regional economics columnist, I realized the single biggest risk to modern family wealth is the predatory nature of corporate medical billing. 
+                </p>
+                <p class="text-onyx/80 leading-relaxed text-lg">
+                    I founded California Patient Advocacy to protect families from financial exhaustion. By combining forensic financial skills with an insider view of institutional billing patterns, our practice acts as a shield for central coast residents.
+                </p>
+                <div class="pt-8 border-t border-sage/20 flex flex-wrap items-center gap-10 mt-8">
+                    <div>
+                        <p class="font-extrabold text-3xl text-forest">30+</p>
+                        <p class="text-sm font-bold text-sage uppercase tracking-wider mt-1">Years Auditing</p>
+                    </div>
+                    <div class="w-px h-12 bg-sage/30 hidden sm:block"></div>
+                    <div>
+                        <p class="font-extrabold text-3xl text-forest">100%</p>
+                        <p class="text-sm font-bold text-sage uppercase tracking-wider mt-1">Local Focus</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="intake" class="reveal-section py-32 px-6 bg-white border-t border-sage/10 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-[800px] h-[800px] bg-sage/5 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/3"></div>
+        
+        <div class="max-w-3xl mx-auto bg-alabaster p-8 md:p-14 rounded-[2.5rem] shadow-2xl shadow-onyx/5 border border-sage/10 relative z-10">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold text-forest tracking-tight">Request a Confidential Review</h2>
+                <p class="text-onyx/70 mt-3 text-lg" id="form-subtitle">Take the first step toward reducing your medical bills.</p>
+            </div>
+            
+            <form onsubmit="event.preventDefault(); alert('Thank you. Ken will reach out to you within 24 hours.');" class="space-y-6">
+                
+                <div id="step-1" class="space-y-8 transition-opacity duration-300">
+                    <div>
+                        <label class="block text-sm font-bold uppercase tracking-wider text-sage mb-4 text-center">What is the primary issue you are facing?</label>
+                        <select class="w-full px-5 py-5 rounded-2xl border-2 border-sage/20 focus:outline-none focus:border-forest text-lg bg-white text-onyx transition-all duration-200 cursor-pointer shadow-sm appearance-none text-center">
+                            <option>I received a massive, unexplained hospital bill.</option>
+                            <option>My insurance wrongfully denied a claim.</option>
+                            <option>I need help navigating Medicare & Senior Care costs.</option>
+                            <option>Other financial healthcare issue.</option>
+                        </select>
+                    </div>
+                    <button type="button" onclick="nextStep()" class="w-full bg-forest hover:bg-forest/90 text-alabaster font-bold text-lg py-5 rounded-xl transition-all duration-300 shadow-xl transform hover:-translate-y-1 flex items-center justify-center gap-2">
+                        Next Step
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </button>
+                    <div class="text-center pt-2">
+                        <span class="text-xs font-bold tracking-widest uppercase text-sage/60">Step 1 of 2</span>
+                    </div>
+                </div>
+
+                <div id="step-2" class="hidden space-y-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <button type="button" onclick="prevStep()" class="text-sage text-sm font-bold hover:text-forest transition-colors">← Back</button>
+                        <span class="text-xs font-bold tracking-widest uppercase text-sage/60">Step 2 of 2</span>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-sage mb-2 ml-1">Your Full Name</label>
+                            <input type="text" required class="w-full px-5 py-4 rounded-xl border border-sage/20 focus:outline-none focus:border-forest bg-white text-onyx">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-sage mb-2 ml-1">Phone Number</label>
+                            <input type="tel" required class="w-full px-5 py-4 rounded-xl border border-sage/20 focus:outline-none focus:border-forest bg-white text-onyx">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-sage mb-2 ml-1">Email Address</label>
+                        <input type="email" required class="w-full px-5 py-4 rounded-xl border border-sage/20 focus:outline-none focus:border-forest bg-white text-onyx">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-sage mb-2 ml-1">Brief Summary (Optional)</label>
+                        <textarea rows="3" class="w-full px-5 py-4 rounded-xl border border-sage/20 focus:outline-none focus:border-forest bg-white text-onyx placeholder:text-onyx/40" placeholder="Exclude medical details. Just the financial facts."></textarea>
+                    </div>
+                    <div class="flex items-center justify-center gap-2 py-2 text-sm text-onyx/70 font-medium">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-forest" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd" />
+                        </svg>
+                        Your data is encrypted and securely handled.
+                    </div>
+                    <button type="submit" class="cta-glow w-full bg-terracotta hover:bg-terracotta/90 text-alabaster font-bold text-lg py-5 rounded-xl transition-all duration-300 shadow-xl transform hover:-translate-y-1">
+                        Submit Case to Ken Partch
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-forest text-alabaster pt-20 pb-8 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-12 gap-12 pb-16 border-b border-white/10">
+            <div class="md:col-span-4 space-y-6">
+                <a href="#" class="flex items-center gap-3 group focus:outline-none" aria-label="California Patient Advocacy Home">
+                    <svg class="w-12 h-12" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M50 5L15 20V50C15 72.5 50 95 50 95C50 95 85 72.5 85 50V20L50 5Z" fill="#FAF8F5"/>
+                        <path d="M50 25V75" stroke="#143625" stroke-width="8" stroke-linecap="round"/>
+                        <path d="M25 50H75" stroke="#143625" stroke-width="8" stroke-linecap="round"/>
+                        <path d="M50 12L21 24.5V50C21 68 50 86 50 86C50 86 79 68 79 50V24.5L50 12Z" stroke="#4A6B5D" stroke-width="3"/>
+                    </svg>
+                    <div class="flex flex-col">
+                        <span class="text-xl font-bold tracking-tight text-alabaster leading-tight uppercase">California</span>
+                        <span class="text-xs tracking-widest text-sage font-bold uppercase -mt-0.5">Patient Advocacy</span>
+                    </div>
+                </a>
+                <p class="text-sm text-alabaster/70 leading-relaxed pr-8">
+                    Protecting the health investments and retirement wealth of Central Coast families from predatory corporate healthcare billing.
+                </p>
+            </div>
+            
+            <div class="md:col-span-3 space-y-4 pt-2">
+                <h4 class="text-sm font-bold tracking-widest uppercase text-sage">Our Services</h4>
+                <ul class="text-sm space-y-3 text-alabaster/80">
+                    <li><a href="#services" class="hover:text-terracotta transition-colors duration-200">Senior Cost Planning</a></li>
+                    <li><a href="#services" class="hover:text-terracotta transition-colors duration-200">Forensic Bill Audits</a></li>
+                    <li><a href="#services" class="hover:text-terracotta transition-colors duration-200">Insurance Denial Appeals</a></li>
+                </ul>
+            </div>
+            
+            <div class="md:col-span-2 space-y-4 pt-2">
+                <h4 class="text-sm font-bold tracking-widest uppercase text-sage">Quick Links</h4>
+                <ul class="text-sm space-y-3 text-alabaster/80">
+                    <li><a href="#services" class="hover:text-terracotta transition-colors duration-200">Core Expertise</a></li>
+                    <li><a href="#about" class="hover:text-terracotta transition-colors duration-200">About Ken Partch</a></li>
+                    <li><a href="#intake" class="hover:text-terracotta transition-colors duration-200">Confidential Intake</a></li>
+                </ul>
+            </div>
+            
+            <div class="md:col-span-3 space-y-4 pt-2">
+                <h4 class="text-sm font-bold tracking-widest uppercase text-sage">Location & Contact</h4>
+                <div class="flex items-start gap-3 text-sm text-alabaster/80 leading-relaxed">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-terracotta shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                    <span>Now serving Santa Maria, Orcutt, and the greater Santa Barbara County footprint.</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto pt-8 text-xs text-alabaster/50 space-y-6">
+            <p class="leading-relaxed bg-white/5 p-6 rounded-xl border border-white/10 text-justify">
+                <strong>Legal Notice:</strong> California Patient Advocacy provides dedicated billing audits, insurance appeal workflows, and financial patient navigation support. Ken Partch is a retired financial advisor. California Patient Advocacy does not provide formal investment portfolio management, legal counsel, fiduciary brokerage advice, or medical diagnostics. 
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-white/10 pt-6">
+                <div>
+                    Copyright © 2026 California Patient Advocacy. All Rights Reserved.
+                </div>
+                <div class="tracking-widest uppercase font-bold text-alabaster/40">
+                    Prototype by <a href="https://www.skyloftdigital.com" target="_blank" rel="noopener noreferrer" class="text-alabaster/80 hover:text-terracotta transition-colors duration-200">Skyloft Digital</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="exit-modal" class="fixed inset-0 z-[100] items-center justify-center hidden opacity-0 transition-opacity duration-300">
+        <div class="absolute inset-0 bg-onyx/80 backdrop-blur-sm" onclick="closeModal()"></div>
+        <div class="relative bg-alabaster w-full max-w-lg p-10 rounded-[2rem] shadow-2xl z-10 border border-sage/20 m-4 transform transition-transform duration-300 scale-95" id="modal-content">
+            <button onclick="closeModal()" class="absolute top-5 right-5 text-onyx/40 hover:text-onyx bg-sage/10 rounded-full p-2 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+            </button>
+            <div class="w-16 h-16 bg-terracotta/10 text-terracotta rounded-2xl flex items-center justify-center mb-6">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6" /></svg>
+            </div>
+            <h3 class="text-2xl font-bold text-forest mb-3">Not ready to talk today?</h3>
+            <p class="text-onyx/70 mb-6 text-sm leading-relaxed">Before you go, download our free financial protection guide: <strong class="text-forest">The 3 Most Common Errors on Central Coast Hospital Bills (And How to Spot Them)</strong>.</p>
+            <form onsubmit="event.preventDefault(); alert('Guide sent to your email!'); closeModal();" class="space-y-4">
+                <input type="email" required placeholder="Enter your email address" class="w-full px-5 py-4 rounded-xl border border-sage/20 focus:outline-none focus:border-forest bg-white text-onyx">
+                <button type="submit" class="w-full bg-terracotta hover:bg-terracotta/90 text-alabaster py-4 rounded-xl font-bold transition-colors duration-300 shadow-md">
+                    Send Me The Free Guide
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // ScrollReveal Animations
+        const revealConfig = {
+            distance: '50px',
+            origin: 'bottom',
+            duration: 1200,
+            delay: 100,
+            easing: 'cubic-bezier(0.215, 0.610, 0.355, 1)',
+            mobile: true,
+            reset: false
+        };
+        ScrollReveal().reveal('.reveal-hero', { ...revealConfig, origin: 'top', duration: 1500 });
+        ScrollReveal().reveal('.reveal-section', revealConfig);
+        
+        // Sticky Header Logic
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            const nav = document.getElementById('main-nav');
+            
+            if (currentScroll <= 0) {
+                nav.classList.remove('-translate-y-[150%]');
+                return;
+            }
+            if (currentScroll > lastScroll && currentScroll > 100) {
+                nav.classList.add('-translate-y-[150%]'); // Scroll Down -> Hide
+            } else {
+                nav.classList.remove('-translate-y-[150%]'); // Scroll Up -> Show
+            }
+            lastScroll = currentScroll;
+        });
+
+        // Multi-step Form Logic
+        function nextStep() {
+            document.getElementById('step-1').classList.add('hidden');
+            document.getElementById('step-2').classList.remove('hidden');
+            document.getElementById('form-subtitle').innerText = "Great. Tell us how to reach you.";
+        }
+        function prevStep() {
+            document.getElementById('step-2').classList.add('hidden');
+            document.getElementById('step-1').classList.remove('hidden');
+            document.getElementById('form-subtitle').innerText = "Take the first step toward reducing your medical bills.";
+        }
+
+        // Exit Intent Modal Logic
+        let modalTriggered = false;
+        const modal = document.getElementById('exit-modal');
+        const modalContent = document.getElementById('modal-content');
+
+        document.addEventListener('mouseout', (e) => {
+            // Trigger when mouse moves out top of viewport
+            if (e.clientY < 10 && !modalTriggered) {
+                modal.classList.remove('hidden');
+                // Small delay for transition classes to take effect
+                setTimeout(() => {
+                    modal.classList.remove('opacity-0');
+                    modalContent.classList.remove('scale-95');
+                    modalContent.classList.add('scale-100');
+                }, 10);
+                modalTriggered = true;
+            }
+        });
+
+        function closeModal() {
+            modal.classList.add('opacity-0');
+            modalContent.classList.remove('scale-100');
+            modalContent.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300); // Wait for transition
+        }
+    </script>
+</body>
+</html>
